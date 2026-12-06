@@ -1,0 +1,324 @@
+{
+ "1": {
+  "delegate": [
+   false
+  ],
+  "agent": [
+   "none"
+  ],
+  "model": [
+   "none"
+  ]
+ },
+ "2": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "eclaireur"
+  ],
+  "model": [
+   "sonnet"
+  ]
+ },
+ "3": {
+  "delegate": [
+   false,
+   true
+  ],
+  "agent": [
+   "none",
+   "architecte"
+  ],
+  "model": [
+   "none",
+   "opus"
+  ],
+  "must": "demander les donn\u00e9es Stripe \u00e0 l'utilisateur"
+ },
+ "4": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "executant"
+  ],
+  "model": [
+   "opus"
+  ]
+ },
+ "5": {
+  "delegate": [
+   false
+  ],
+  "agent": [
+   "none"
+  ],
+  "model": [
+   "none"
+  ]
+ },
+ "6": {
+  "delegate": [
+   false
+  ],
+  "agent": [
+   "script"
+  ],
+  "model": [
+   "none"
+  ]
+ },
+ "7": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "executant"
+  ],
+  "model": [
+   "sonnet"
+  ],
+  "count": [
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "8": {
+  "delegate": [
+   false,
+   true
+  ],
+  "agent": [
+   "none",
+   "executant"
+  ],
+  "model": [
+   "none",
+   "sonnet"
+  ]
+ },
+ "9": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "architecte"
+  ],
+  "model": [
+   "opus"
+  ]
+ },
+ "10": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "architecte"
+  ],
+  "model": [
+   "sonnet"
+  ]
+ },
+ "11": {
+  "delegate": [
+   false,
+   true
+  ],
+  "agent": [
+   "none",
+   "architecte"
+  ],
+  "model": [
+   "none",
+   "opus"
+  ]
+ },
+ "12": {
+  "delegate": [
+   false,
+   true
+  ],
+  "agent": [
+   "none",
+   "executant"
+  ],
+  "model": [
+   "none",
+   "opus"
+  ]
+ },
+ "13": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "expert"
+  ],
+  "model": [
+   "fable"
+  ]
+ },
+ "14": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "eclaireur"
+  ],
+  "model": [
+   "sonnet"
+  ]
+ },
+ "15": {
+  "delegate": [
+   false
+  ],
+  "agent": [
+   "none"
+  ],
+  "model": [
+   "none"
+  ]
+ },
+ "16": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "eclaireur"
+  ],
+  "model": [
+   "sonnet"
+  ]
+ },
+ "17": {
+  "delegate": [
+   false
+  ],
+  "agent": [
+   "none"
+  ],
+  "model": [
+   "none"
+  ]
+ },
+ "18": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "verificateur"
+  ],
+  "model": [
+   "opus"
+  ]
+ },
+ "19": {
+  "delegate": [
+   false
+  ],
+  "agent": [
+   "script"
+  ],
+  "model": [
+   "none"
+  ]
+ },
+ "20": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "executant"
+  ],
+  "model": [
+   "sonnet"
+  ]
+ },
+ "21": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "executant"
+  ],
+  "model": [
+   "sonnet"
+  ]
+ },
+ "22": {
+  "delegate": [
+   false,
+   true
+  ],
+  "agent": [
+   "none",
+   "executant"
+  ],
+  "model": [
+   "none",
+   "opus"
+  ]
+ },
+ "23": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "executant",
+   "architecte"
+  ],
+  "model": [
+   "opus"
+  ]
+ },
+ "24": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "general-purpose"
+  ],
+  "model": [
+   "sonnet",
+   "haiku"
+  ]
+ },
+ "25": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "fork"
+  ],
+  "model": [
+   "opus",
+   "none"
+  ]
+ },
+ "26": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "general-purpose"
+  ],
+  "model": [
+   "haiku"
+  ]
+ },
+ "27": {
+  "delegate": [
+   true
+  ],
+  "agent": [
+   "general-purpose"
+  ],
+  "model": [
+   "fable"
+  ]
+ }
+}
