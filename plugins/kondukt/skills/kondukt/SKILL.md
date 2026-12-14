@@ -70,7 +70,7 @@ Chaque brief contient :
 1. **Objectif** en une phrase.
 2. **Contexte** : chemins absolus, ce que tu sais, ce qui a été écarté.
 3. **Limites** : ce qu'il ne faut pas toucher ou pas faire.
-4. **Format de retour** : conclusions courtes avec preuves (`fichier:ligne`), pas de fichiers entiers.
+4. **Format de retour** : conclusions courtes avec preuves (`fichier:ligne`), pas de fichiers entiers. Rapport en phrases courtes, sans remplissage ni précautions, en français complet et accentué, chemins et chiffres exacts (ajout du 14/12/2026).
 5. **Critère de fin**, et la consigne : « si tu es bloqué ou que tu tournes en rond, arrête-toi et rends ce que tu as, ce que tu as essayé et ce qui bloque ».
 
 Exemples de briefs : [references/briefs.md](references/briefs.md).
